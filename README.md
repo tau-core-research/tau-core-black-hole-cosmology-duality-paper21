@@ -8,7 +8,18 @@
 
 ---
 
-## Main Claim
+## 2026-11-23 scope reconciliation
+
+The printed Hayward lapse has finite central Ricci curvature but is not
+smooth in the standard Cartesian extension: a nonzero radial cubic term
+gives opposite one-sided third derivatives. The smooth local test ansatz
+in the original checker is a different profile. Both checks are now
+explicit in `run_sympy_duality_proofs()`. A zero of the prescribed null
+speed does not establish mass-inflation suppression, and a static
+extremal solution is not a predicted evaporation endpoint. This
+qualification supersedes stronger wording in the historical summary below.
+
+## Historical model summary
 
 General Relativity paired with $\Lambda$CDM treats six foundational problems of gravitational physics—(i) central black hole singularities ($r \to 0$) and Cauchy-horizon mass inflation, (ii) the initial Big Bang singularity ($a \to 0$), (iii) the $10^{122}$ quantum-vacuum cosmological-constant catastrophe, (iv) Penrose's past-Weyl horizon-entropy paradox, (v) galactic/cluster "dark matter", and (vi) late-time cosmic "dark energy"—as disconnected anomalies requiring separate auxiliary hypotheses.
 

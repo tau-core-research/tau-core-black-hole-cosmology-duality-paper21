@@ -218,7 +218,7 @@ def run_sympy_duality_proofs() -> dict:
     )
     su2_holonomy_bounce_exact = bool(sp.simplify(H_ham_sq_on_shell - H_std_sq * (1 - H_std_sq / H_crit_sq)) == 0)
 
-    # --- Hardened V5a: Zone II -> Zone IV PG C^infinity 3-Vector Regularity vs Point-Yukawa Singularity ---
+    # --- Compare the point-source, smooth local and printed Hayward profiles. ---
     def _ricci_spherical(f_expr: sp.Expr) -> sp.Expr:
         return sp.simplify(-sp.diff(f_expr, r, 2) - (4 / r) * sp.diff(f_expr, r) + (2 / r**2) * (1 - f_expr))
 
@@ -233,6 +233,15 @@ def run_sympy_duality_proofs() -> dict:
     pg_vector_regularity_exact = bool(
         sp.simplify(sp.diff(f_pg_smooth, r).subs(r, 0)) == 0
         and sp.simplify(sp.limit(_ricci_spherical(f_pg_smooth), r, 0) - 12 / ls_sym**2) == 0
+    )
+    # The smooth local beta ansatz above is not the manuscript's Hayward lapse.
+    f_hayward = 1 - rs * r**2 / (r**3 + rs * ls_sym**2)
+    hayward_r = _ricci_spherical(f_hayward)
+    hayward_center_series = sp.series(hayward_r, r, 0, 4).removeO()
+    hayward_non_c3 = bool(
+        sp.simplify(hayward_center_series - (12 / ls_sym**2 - 42 * r**3 / (rs * ls_sym**4))) == 0
+        and sp.simplify(sp.limit(sp.diff(hayward_r, r, 3), r, 0, dir="+")
+                        + 252 / (rs * ls_sym**4)) == 0
     )
 
     # --- Hardened V5b: Discrete K_4 Plaquette Gap vs PSSTW Thermal Breakdown ---
@@ -263,6 +272,7 @@ def run_sympy_duality_proofs() -> dict:
         "su2_holonomy_hamiltonian_bounce_exact": su2_holonomy_bounce_exact,
         "naive_point_yukawa_ricci_singular_verified": naive_yukawa_ricci_singular,
         "pg_smooth_3vector_ricci_regular_12_over_ellstar2_exact": pg_vector_regularity_exact,
+        "hayward_ricci_finite_but_not_C3_standard_cartesian_exact": hayward_non_c3,
         "delta_plaq_single_plaquette_gap": delta_plaq,
         "delta_PSSTW_thermal_breakdown": delta_psstw,
         "plaquette_gap_exceeds_20x_PSSTW_exact": plaquette_exceeds_psstw,
@@ -770,6 +780,7 @@ def main() -> None:
     assert sympy_res["su2_holonomy_hamiltonian_bounce_exact"] is True
     assert sympy_res["naive_point_yukawa_ricci_singular_verified"] is True
     assert sympy_res["pg_smooth_3vector_ricci_regular_12_over_ellstar2_exact"] is True
+    assert sympy_res["hayward_ricci_finite_but_not_C3_standard_cartesian_exact"] is True
     assert sympy_res["plaquette_gap_exceeds_20x_PSSTW_exact"] is True
 
     # Save JSON and CSVs
