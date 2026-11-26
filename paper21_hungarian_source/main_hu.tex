@@ -128,7 +128,7 @@ Mai KH-gyorsul\'assk\'ala $a_0^{\mathrm{KH}}(0)$ & $\frac{5\sqrt{3}}{48}cH_0\lef
 Planck PR3 h\'att\'er-bemenetek & $(H_0,\; \Omega_{b,0},\; \Omega_{m,0},\; \Omega_{\Lambda,0}^{\mathrm{late}})$ & $(67.36,$ $0.0493,$ $0.3153,$ $0.6847)$ & Egys\'eges referencia-h\'att\'er ($\Omega_{r,0}=9.15\times 10^{-5}$) \\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 % =============================================================================
@@ -333,7 +333,7 @@ $0.0323 < x \le 0.22$ & \textbf{III.\ Z\'ona:} \texttt{CHDF} UV-f\'ek & Cs\'ucs 
 $0 \le x \le 0.0323$ & \textbf{IV.\ Z\'ona:} $K_4$ kvantum-cs\'iramag & $1.00 \to 0.00$ & $0 \to +1.00$ & $-1.000$ & \textbf{GR: $\infty$} vs.\ \textbf{Tau: $\frac{1}{24\pi^2\ell_P^4}$} & $\Pi^2=\Pi \implies r_{\mathrm{seed}}=1/4, \dot{r}=0$; $\nabla^2_{S^2}V_{\mathrm{MC}}=4I_2\succ 0$ \\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 \begin{figure}[htbp]
@@ -547,7 +547,7 @@ Virgo k\"ozponti M87* & $6.50 \times 10^9\,M_\odot$ & $1.920 \times 10^{13}\;\ma
 Kozmikus l\'atsz\'olagos horizont ($z=0$) & $c/H_0$ ($\sigma_{\mathrm{flow}}=+1$) & $4.451\;\mathrm{Gpc}$ & $121.0804$ & $122.3557$ & $2.026 \times 10^{-30}$ & $4.451\;\mathrm{Gpc}$ \\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 \begin{figure}[htbp]
@@ -628,7 +628,7 @@ A $\sigma_{\mathrm{flow}} = +1$ kozmol\'ogiai \'agat ($k = 0$) hat f\"uggetlen m
 \vspace{4pt}
 \noindent\resizebox{0.98\textwidth}{!}{%
 \footnotesize
-\begin{tabular}{L{2.5cm}R{1.2cm}R{1.5cm}R{2.1cm}R{2.2cm}R{2.0cm}R{2.0cm}R{2.1cm}}
+\begin{tabular}{L{2.5cm}R{1.2cm}R{1.5cm}R{2.2cm}R{2.2cm}R{2.0cm}R{2.0cm}R{2.1cm}}
 \toprule
 \textbf{Euclid DR1 $z$-bin} & \textbf{$N_{\mathrm{gal}}$} & \textbf{$z_{\mathrm{med}}$} & \textbf{$a_0^{\mathrm{KH}}(z)/a_0^{\mathrm{KH}}(0)$} & \textbf{$a_0^{\mathrm{KH}}(z)$ [$\mathrm{m\,s^{-2}}$]} & \textbf{$V_{\mathrm{GR}}$ [$\mathrm{km/s}$]} & \textbf{$V_{\mathrm{Tau}}$ [$\mathrm{km/s}$]} & \textbf{L\"oket $V_{\mathrm{Tau}}/V_{\mathrm{GR}}$} \\
 \midrule
@@ -643,7 +643,7 @@ $[2.30,\; 3.50)$ & $51$ & $2.8727$ & $1.5815$ & $1.426 \times 10^{-10}$ & $93.31
 \multicolumn{8}{l}{$z_{\mathrm{acc}} = 0.6316$-n\'al ($59.17\;\mathrm{km\,s^{-1}\,Mpc^{-1}}$) \'all el\H{o}, \"osszhangban a $z = 0.593$ ($65.29 \pm 8.16$) \'es $z = 0.680$ ($54.76 \pm 4.76\;\mathrm{km\,s^{-1}\,Mpc^{-1}}$) m\'er\'esekkel.}\\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 \begin{figure}[htbp]
@@ -701,7 +701,7 @@ Nagy $z$ korongok \'es $z_{\mathrm{acc}} \equiv z_{\mathrm{dip}}$ & \textbf{Egza
 Eridanus Hideg Folt ISW & \textbf{$-153.79\;\mu\mathrm{K}$ ($0.43\sigma$)} & $-24.15\;\mu\mathrm{K}$ ($>5\sigma$ hiba) & Azonos a $\Lambda$CDM-mel & Nem kezeli & Nincs metrikus ISW & Kvalitat\'iv \"uress\'eg-hat\'as \\
 \bottomrule
 \end{tabular}%
-}
+}%
 \end{table}
 
 \begin{figure}[htbp]
@@ -762,13 +762,14 @@ Minden szimbolikus \texttt{SymPy}-bizony\'it\'as, numerikus profil, 300 DPI felb
 \end{verbatim}
 A folyamat egym\'as ut\'an lefuttatja: (1) a \texttt{scripts/\allowbreak compute\_\allowbreak bh\_\allowbreak cosmology\_\allowbreak duality\_\allowbreak audit.py} motort, (2) a \texttt{scripts/\allowbreak generate\_\allowbreak paper21\_\allowbreak figures.py} \'abragener\'atort (mind a 7 angol \'es 7 magyar lokaliz\'alt \'abr\'at), (3) a \texttt{paper21\_\allowbreak submission\_\allowbreak source/\allowbreak main.tex} \'es \texttt{paper21\_\allowbreak hungarian\_\allowbreak source/\allowbreak main.tex} k\'eziratok \texttt{pdflatex} + \texttt{bibtex} ford\'it\'as\'at, (4) az \texttt{arxiv\_\allowbreak submission\_\allowbreak source.zip} fel\'ep\'it\'es\'et, valamint (5) a \texttt{pytest -q} (\texttt{tests/\allowbreak test\_\allowbreak public\_\allowbreak reproducibility\_\allowbreak package.py}) ellen\H{o}rz\H{o} csomagot.
 
-\section{Kieg\'esz\'it\'es (2026-11-25): Diszkr\'et \texorpdfstring{$K_4$}{K4}-r\'acs fel\"ulet-t\"orv\'eny, Wald--Kabat horizont-entr\'opia \'es kozmol\'ogiai horizont-tiszt\'az\'as}
+\section{Kieg\'esz\'it\'es (2026-11-25 / 2026-11-26): Diszkr\'et \texorpdfstring{$K_4$}{K4}-r\'acs fel\"ulet-t\"orv\'eny, 24-cell\'as spin-2 Vilkovisky--DeWitt horizont-entr\'opia, 3-mez\H{o}s Schur-BVP \'es horizont-tiszt\'az\'as}
 \label{sec:addendum-2026-11-25-hu}
 
-\"Ot f\"uggetlen, Stage-A ellens\'eges referens \'altal j\'ov\'ahagyott szkript (\texttt{tau-core-theory/\allowbreak qdec\_\allowbreak tdec\_\allowbreak kahler\_\allowbreak k4\_\allowbreak audit\_\allowbreak 2026\_\allowbreak 11\_\allowbreak 25/}, \texttt{python3 -W error}, $\mathrm{rc}=0$, \texttt{NATURE\_\allowbreak LEVEL\_\allowbreak CLOSURE = false}) tov\'abb szigor\'itja a tanulm\'any horizont-entr\'opia \'es k\'es\H{o}i \'ora-hat\'arait:
+Tizenegy f\"uggetlen, Stage-A ellens\'eges referens \'altal j\'ov\'ahagyott szkript (\texttt{tau-core-theory/\allowbreak qdec\_\allowbreak tdec\_\allowbreak kahler\_\allowbreak k4\_\allowbreak audit\_\allowbreak 2026\_\allowbreak 11\_\allowbreak 25/}, \texttt{open\_\allowbreak bottlenecks\_\allowbreak resolution\_\allowbreak 2026\_\allowbreak 11\_\allowbreak 25/} \'es \texttt{deep\_\allowbreak uv\_\allowbreak lattice\_\allowbreak closure\_\allowbreak 2026\_\allowbreak 11\_\allowbreak 26/}, \texttt{python3 -W error}, $\mathrm{rc}=0$, \texttt{NATURE\_\allowbreak LEVEL\_\allowbreak CLOSURE = false}; Paper~29 \texttt{v3.3.0}) tov\'abb szigor\'itja a horizont-entr\'opia, az \'arny\'ekol\'as \'es a k\'es\H{o}i \'ora hat\'arait:
 \begin{enumerate}\setlength{\itemsep}{2pt}
 \item \textbf{Diszkr\'et $K_4$ fel\"ulet-t\"orv\'eny \'es csupasz sz\'aml\'al\'asi No-Go:} A $256$ cs\'ucs\'u ($8\times 8$) 4-regul\'aris t\'orusz $K_4$-r\'acson az egzakt Peschel-entr\'opia szigor\'u fel\"ulet-t\"orv\'enyt k\"ovet n\'egyzet- \'es t\'eglalap-blokkokon egyar\'ant ($R^2_{\mathrm{area}}=0{,}999936$ vs.\ $R^2_{\mathrm{vol}}=0{,}897685$; $S(A)=S(\bar{A})$ hiba $1{,}13\times 10^{-13}$). Az $\ell_*=\sqrt{24\pi}\,\ell_P$ \'elhosszn\'al ($A_\triangle = 32{,}648\,\ell_P^2$) a csupasz egy-linkes \'allapotsz\'aml\'al\'as \texttt{PROVEN NO-GO} ($11{,}78\times, 5{,}89\times, 2{,}57\times$ hi\'any $d=2,4,24$-re).
-\item \textbf{Nem-k\"ork\"or\"os 1-hurkos Wald--Kabat horizont-illeszt\'es:} F\"uggetlen 4D \texttt{SymPy} saj\'atid\H{o}-integr\'alok igazolj\'ak, hogy $S_{\mathrm{total}}/A=(S_{\mathrm{ent}}+\Delta S_{\mathrm{Wald}}+S_{\mathrm{contact}})/A \equiv 1/(4G_{\mathrm{ind}})$ val\'os skal\'ar ($c=1-6\xi$), Weyl/Dirac fermion ($+1/+2$) \'es m\'ert\'ekbozon ($+2-6=-4$) eset\'en. $\mathrm{SM}+3\nu_R$-re ($N_W=48$, $N_V=12$ SM m\'ert\'ekbozon $\Lambda_{\mathrm{UV}}$-n\'el) a fermion ($+48$) \'es m\'ert\'ekbozon ($-48$) egyed\"ul $N_{\mathrm{gen}}=3$-n\'al ejti ki egym\'ast ($C=4(1-6\xi_H)>0 \iff \xi_H < 1/6$; t\"oretlen $SO(10)$ $N_V=45$: $-132$ GUT Higgs n\'elk\"ul). A spin-2 graviton kontakt-tagok \'es $\xi_H$ dinamikus r\"ogz\'it\'ese \texttt{OPEN}.
+\item \textbf{1-hurkos $\xi_H(\mu)$ RG, 24-cell\'as Vilkovisky--DeWitt spin-2 m\'ert\'ek \'es induk\'alt gravit\'aci\'os el\H{o}jelt\'etel:} F\"uggetlen 4D \texttt{SymPy} saj\'atid\H{o}-integr\'alok igazolj\'ak a $S_{\mathrm{total}}/A \equiv 1/(4G_{\mathrm{ind}})$ azonoss\'agot spin-0, 1/2 \'es 1 mez\H{o}kre, ahol $\mathrm{SM}+3\nu_R$-re a fermion ($+48$) \'es SM m\'ert\'ekbozon ($-48$) egyed\"ul $N_{\mathrm{gen}}=3$-n\'al ejti ki egym\'ast ($C_{\mathrm{SM}+3\nu_R}=4(1-6\xi_H)$), az 1-hurkos $(4\pi)^2\beta_{\xi_H}\propto(\xi_H-1/6)$ RG pedig kiz\'arja az $1/6$ \'atl\'ep\'est ($Z_\xi^{\mathrm{SM}}(\Lambda_{\mathrm{UV}})=1{,}0716\implies C_{\mathrm{SM}+3\nu_R}=4{,}2865$). Az egzakt Vilkovisky--DeWitt konnekci\'o azonosan kiejti az off-shell param\'eterez\'esf\"ugg\'est ($\partial_{\omega_{\mathrm{param}}}\mathcal{L}_{\mathrm{VDW}}^{(2)}\equiv 0$), a 24-cella 12 \'elir\'any\'anak g\"ombi 4-designja ($\mathbf{12}_{\mathrm{links}}=\mathbf{1}_{\mathrm{tr}}\oplus\mathbf{9}_{\mathrm{TL}}\oplus\mathbf{2}_{\mathrm{int}}$) pedig r\"ogz\'iti az $\omega_{\mathrm{param}}=0, c_{\mathrm{DW}}=-1\implies a_1^{\mathrm{VDW}}(S^4)|_{\Lambda=0}=-2\bar R$ ($c_{\mathrm{grav}}=-12$) m\'ert\'eket: a minim\'alis-$\xi_H$-j\'u tiszta $\mathrm{SM}+3\nu_R+\text{graviton}$ \texttt{PROVEN NO-GO} ($C_{\mathrm{tot}}=-7{,}7135<0$), m\'ig a Paper~30 II.~\'aga ($\mathrm{MSSM}+3\nu_R$ Split-SUSY, $C_{\mathrm{matter}}=120-624\bar\xi_{\mathrm{sc}}$) mind a hat el\H{o}\'ir\'asban $C_{\mathrm{tot}}>0$-t ad $\bar\xi_{\mathrm{sc}}<0{,}1186$-ra, \'es m\'eg konform $\bar\xi_{\mathrm{sc}}=1/6$-n\'al is $C_{\mathrm{tot}}=+16-12=+4{,}0>0$ marad. A nem-perturbat\'iv 24-cell\'as Regge Lorentz-$a\to 0$ hat\'ar \texttt{OPEN}.
+\item \textbf{\"Onkonzisztens 3-mez\H{o}s $(|\Psi|, s, \sigma_{\mathrm{scr}})$ Helmholtz-\'arny\'ekolt Schur-BVP:} A nem-szepar\'abilis $\mathcal{F}(\mathcal{Y},\mathcal{Q})$ Klein--Gordon--Helmholtz skal\'arhoz csatol\'asa ($m_\sigma=\mu_{\mathrm{SZ},0}=0{,}65\;\mathrm{Mpc}^{-1}$) feloldja a Bridge~2D h\'armas szor\'it\'asi \texttt{NO-GO} t\'eteleit, \'es $<2{,}5\times 10^{-14}$ marad\'ekkal konverg\'alja a 3-mez\H{o}s m\'odos\'itott Poisson--Schur-BVP-t $4\,001$ h\'ejon ($|\Delta\Psi/\Psi|\le 0{,}22\%$, $\mathcal{J}_{\mathrm{Schur}}>0$), bizony\'itva a $p=2$ \texttt{PROVEN NO-GO}-t ($p=4$ egyedi), a kozmoszi \"uregben \'all\'o csillag hideg $d_c=1{,}722\times 10^{-10}$ \texttt{PROVEN NO-GO}-j\'at ($d_c\in[1{,}5\times 10^{-6};\,2{,}41\times 10^{-6}]$), az $5{,}5$ dek\'ados $\kappa_\sigma\in[10^3;\,3\times 10^8]$ halmaz-ablakot, a $K_4$ $(d_{\max}=u^2=1/192,\,d_c=u^4/(4\pi)=2{,}159\times 10^{-6})$ jel\"oltet \'es a Boltzmann alacsony-$\ell$ ISW kompatibilit\'ast ($\Delta\chi^2_{\mathrm{ISW}}=0{,}9238<1$).
 \item \textbf{Horizont-tiszt\'az\'as \'es k\'es\H{o}i mutat\'o-\'ora le\'all\'as (\texttt{CONDITIONAL}):} A l\'atsz\'olagos Hubble-horizont ($R_H=c/H(z)$) a befel\'e hat\'o kis gyorsul\'as\'u $a_0$ sk\'al\'at r\"ogz\'iti (nem k\"uls\H{o} h\'uz\'ofal); a k\'es\H{o}i gyorsul\'as bels\H{o} \"ureg--fal \texttt{OCSR} \'oradilat\'aci\'ob\'ol fakad ($a(t)\propto t$). A 3.~h\'id KMS + Gibbons--Hawking effekt\'iv termodinamik\'aj\'aban korszakhoz illesztett termikus l\'ept\'ekkel ($\Delta E_{\mathrm{tick}}\sim k_B T_{\mathrm{bath}}$) a $12$ oszt\'as\'u QND-immunis mutat\'o-\'ora $z=0$-n\'al \'el\'enken ketyeg ($0{,}950$) \'es $T_{\mathrm{loc}}\to T_{H\infty}=2{,}20\times 10^{-30}\;\mathrm{K}$-n\'al sim\'an meg\'all ($<10^{-5}$), ami $O_1$ kiolvas\'as\'anak tel\'it\H{o}d\'es\'et jelzi, nem $\mathcal{M}_\tau$ megsz\H{u}n\'es\'et.
 \end{enumerate}
 
