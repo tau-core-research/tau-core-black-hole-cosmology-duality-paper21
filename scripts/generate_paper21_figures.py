@@ -158,10 +158,10 @@ def generate_fig1(res: dict, lang: str) -> None:
     )
 
     fig.suptitle(
-        "Kettős Painlevé–Gullstrand Téridő- és Fénykúp-Dőlési Architektúra a Tau Core (v20, k = 0) Elméletben\n"
+        "Kettős Painlevé–Gullstrand Téridő- és Fénykúp-Dőlési Architektúra a Tau Core (v20, D1: k = 1) Elméletben\n"
         "A fekete lyukak (σ_flow = −1) és az Ősrobbanás / kozmikus tágulás (σ_flow = +1) egzakt előjel-inverziós dualitása közös K₄ csíramagon"
         if hu else
-        "Dual Painlevé–Gullstrand Spacetime & Light-Cone Tilt Architecture in Tau Core (v20, k = 0)\n"
+        "Dual Painlevé–Gullstrand Spacetime & Light-Cone Tilt Architecture in Tau Core (v20, D1: k = 1)\n"
         "Exact Sign-Inversion Duality Between Black Holes (σ_flow = −1) and Big Bang / Cosmic Expansion (σ_flow = +1) on a Shared K₄ Seed Core",
         fontsize=13.2, fontweight="bold", color=NAVY, y=0.955,
     )
@@ -504,14 +504,14 @@ def generate_fig1(res: dict, lang: str) -> None:
         r"$K_{\mathrm{cos}} = -c^2(1-\beta^2)\mathrm{d}t - Hr\,\mathrm{d}r$" + "\n"
         r"$\mathrm{d}K_{\mathrm{cos}} = -r(2H^2 + \dot{H})\,\mathrm{d}t \wedge \mathrm{d}r$" + "\n"
         r"$|\kappa_{\mathrm{KH}}| = cH\left|1 - \frac{3}{4}\Omega_m(z)\right|$" + "\n"
-        r"• $a_0^{\mathrm{KH}}(z) = \frac{5\sqrt{3}}{48}|\kappa_{\mathrm{KH}}(z)|$ ($k=0$)"
+        r"• $a_0^{\mathrm{KH}}(z) = \frac{5\sqrt{3}}{48}|\kappa_{\mathrm{KH}}(z)|$ (D1: $k=1$)"
         if hu else
         "COSMIC BRANCH (σ_flow = +1)\n"
         "──────────────────────\n"
         r"$K_{\mathrm{cos}} = -c^2(1-\beta^2)\mathrm{d}t - Hr\,\mathrm{d}r$" + "\n"
         r"$\mathrm{d}K_{\mathrm{cos}} = -r(2H^2 + \dot{H})\,\mathrm{d}t \wedge \mathrm{d}r$" + "\n"
         r"$|\kappa_{\mathrm{KH}}| = cH\left|1 - \frac{3}{4}\Omega_m(z)\right|$" + "\n"
-        r"• $a_0^{\mathrm{KH}}(z) = \frac{5\sqrt{3}}{48}|\kappa_{\mathrm{KH}}(z)|$ ($k=0$)"
+        r"• $a_0^{\mathrm{KH}}(z) = \frac{5\sqrt{3}}{48}|\kappa_{\mathrm{KH}}(z)|$ (D1: $k=1$)"
     )
     ax_c.text(2.59, 2.06, bh_card_txt, fontsize=7.35, color=NAVY, ha="center", va="center", linespacing=1.38)
     ax_c.text(7.40, 2.06, cos_card_txt, fontsize=7.35, color=NAVY, ha="center", va="center", linespacing=1.38)
@@ -707,13 +707,13 @@ def generate_fig2(res: dict, bh_rows: list[dict], lang: str) -> None:
 
     ax_c.text(
         1.42, 13.0,
-        "Univerzális Planck-korlát (k = 0):\n"
+        "Univerzális Planck-korlát (D1: k = 1):\n"
         r"$\ell_* = \sqrt{24\pi}\,\ell_P \approx 8.683\,\ell_P$" + "\n"
         r"$\mathcal{K}_{\max}\,\ell_P^4 = \frac{1}{24\pi^2} \approx 4.22 \times 10^{-3}$" + "\n"
         "• Nincs r = 0 görbületi szingularitás\n"
         "• Külső térben (r ≥ r_s): GR ≡ Tau egzaktul"
         if hu else
-        "Universal Planckian Bound (k = 0):\n"
+        "Universal Planckian Bound (D1: k = 1):\n"
         r"$\ell_* = \sqrt{24\pi}\,\ell_P \approx 8.683\,\ell_P$" + "\n"
         r"$\mathcal{K}_{\max}\,\ell_P^4 = \frac{1}{24\pi^2} \approx 4.22 \times 10^{-3}$" + "\n"
         "• Zero central curvature singularity\n"
@@ -959,7 +959,7 @@ def generate_fig3(res: dict, cos_rows: list[dict], lang: str) -> None:
         "10¹¹³·⁷ J/m³\n(10¹²³× hiba!)" if hu else "10¹¹³·⁷ J/m³\n(10¹²³× error!)",
         "10¹⁰⁹·⁹ J/m³",
         "Λ_UV,bulk ≡ 0!\n(>120 rend kioltva)" if hu else "Λ_UV,bulk ≡ 0!\n(>120 dec. cancelled)",
-        "5.35×10⁻¹⁰\nJ/m³ (k = 0)",
+        "5.35×10⁻¹⁰\nJ/m³ (D1: k = 1)",
         "5.35×10⁻¹⁰\nJ/m³ (egzakt)" if hu else "5.35×10⁻¹⁰\nJ/m³ (exact)",
     ]
     for idx, (xp, vy, vtxt) in enumerate(zip(x_pos, vals, val_labels)):
@@ -1452,10 +1452,10 @@ def generate_fig5(res: dict, lang: str) -> None:
     )
 
     fig.suptitle(
-        "Többcsatornás Erős-Teri és Asztrofizikai Fekete Lyuk Validáció (k = 0 Szabad Paraméter)\n"
+        "Többcsatornás Erős-Teri és Asztrofizikai Fekete Lyuk Validáció (D1: k = 1, a₀ Illesztett)\n"
         "EHT Sgr A* és M87* foton-gyűrűk, 25 nagyságrendű COCA-H1 árnyékolás, M87* OCSR haló-átmenet és LIGO plakett-területtétel"
         if hu else
-        "Multi-Messenger Strong-Field & Astrophysical Black Hole Validation (k = 0 Free Parameters)\n"
+        "Multi-Messenger Strong-Field & Astrophysical Black Hole Validation (D1: k = 1, a₀ Fitted)\n"
         "EHT Sgr A* & M87* Photon Rings, 25-Decade COCA-H1 Screening, M87* OCSR Halo Transition & LIGO Plaquette Area Theorem",
         fontsize=13.0, fontweight="bold", color=NAVY, y=0.962,
     )
@@ -1506,7 +1506,7 @@ def generate_fig5(res: dict, lang: str) -> None:
     ax_ring.imshow(img, cmap="inferno", origin="lower", extent=[-1.7, 1.7, -1.7, 1.7])
     ax_ring.set_xticks([])
     ax_ring.set_yticks([])
-    ax_ring.set_title("Tau k=0 gyűrű" if hu else "Tau k=0 Ring", fontsize=6.9, fontweight="bold", color=NAVY, pad=2)
+    ax_ring.set_title("Tau D1 gyűrű" if hu else "Tau D1 Ring", fontsize=6.9, fontweight="bold", color=NAVY, pad=2)
 
     ax_a.text(
         46.0, 0.14,
@@ -1635,8 +1635,8 @@ def generate_fig5(res: dict, lang: str) -> None:
                   label=("Barionos GR (SMBH + Sérsic csillagtest, sötét haló nélkül)"
                          if hu else "Baryonic GR (SMBH + Stellar Sérsic, No DM)"))
     ax_c.semilogx(r_kpc, v_tau, color=BLUE, lw=2.8,
-                  label=("Tau Core OCSR + COCA-H1 (k = 0, sötétanyag-csúcs nélkül)"
-                         if hu else "Tau Core OCSR + COCA-H1 (k = 0, No DM Cusp)"))
+                  label=("Tau Core OCSR + COCA-H1 (D1: k = 1, sötétanyag-csúcs nélkül)"
+                         if hu else "Tau Core OCSR + COCA-H1 (D1: k = 1, No DM Cusp)"))
 
     # Representative M87 stellar/GC/PN dynamical dispersion-equivalent circular speed benchmarks (Gebhardt+ 2011 / Murphy+ 2011)
     r_obs_m87 = [0.025, 0.06, 0.25, 1.2, 4.5, 12.0, 28.0]
@@ -1853,7 +1853,7 @@ def generate_fig6(res: dict, f3p: dict, lang: str) -> None:
     ax_b.plot(ell, dl_lcdm, color=AMBER, ls="--", lw=2.5,
               label=(r"$\Lambda\mathrm{CDM}$ CAMB ($\Omega_c/\Omega_b = 5.364$, $\chi^2 = 584.33$)"))
     ax_b.plot(ell, dl_tau, color=BLUE, lw=2.0, alpha=0.92,
-              label=(r"Tau Core $k=0$ ($\Omega_A/\Omega_b = 5.3681$, $\chi^2 = 584.24$, $0.06\sigma$)"))
+              label=(r"Tau Core (D1: $k=1$) ($\Omega_A/\Omega_b = 5.3681$, $\chi^2 = 584.24$, $0.06\sigma$)"))
 
     ax_b.annotate(
         "3. akusztikus csúcs (ℓ ≈ 813):\n"
@@ -1907,8 +1907,8 @@ def generate_fig6(res: dict, f3p: dict, lang: str) -> None:
     # Inset bar comparison of chi^2 on 43 JWST+HST Mancera Pina+ (2025) z~0.9 disks
     ax_mp = ax_c.inset_axes([0.46, 0.19, 0.50, 0.39])
     ax_mp.set_facecolor("#FFFFFF")
-    mp_names = (["Tau KH+COCA\n(k = 0)", "Statikus\nRAR", "ΛCDM\nSHMR"]
-                if hu else ["Tau KH+COCA\n(k = 0)", "Static\nRAR", "ΛCDM\nSHMR"])
+    mp_names = (["Tau KH+COCA\n(D1: k = 1)", "Statikus\nRAR", "ΛCDM\nSHMR"]
+                if hu else ["Tau KH+COCA\n(D1: k = 1)", "Static\nRAR", "ΛCDM\nSHMR"])
     mp_chi2 = [float(mp_res["tau_kh_coca_chi2"]), float(mp_res["static_rar_chi2"]), float(mp_res["lcdm_shmr_chi2"])]
     mp_cols = [TEAL, AMBER, CRIMSON]
     ax_mp.barh([2, 1, 0], mp_chi2, height=0.58, color=mp_cols, edgecolor=NAVY, lw=0.85)
@@ -2015,10 +2015,10 @@ def generate_fig7(res: dict, lang: str) -> None:
 
     fig.suptitle(
         "Mester Fekete Lyuk ↔ Ősrobbanás / Kozmikus Tágulás Dualitási Mátrix és 5-Kapu Falszifikációs Eredménytábla\n"
-        "Zéró szabad paraméteres (k = 0) szerkezeti szintézis, többcsatornás MEGFELELT kapuk és őszinte nyitott kutatási határterületek"
+        "Auditált (D1: k = 1, a₀ illesztett) szerkezeti szintézis, többcsatornás MEGFELELT kapuk és őszinte nyitott kutatási határterületek"
         if hu else
         "Master Black Hole ↔ Big Bang / Cosmic Expansion Duality Matrix & 5-Gate Prospective Falsification Scorecard\n"
-        "Zero-Free-Parameter (k = 0) Structural Synthesis, Multi-Probe PASS Gates & Explicit Open Frontier Disclosure",
+        "Audited (D1: k = 1, a₀ Fitted) Structural Synthesis, Multi-Probe PASS Gates & Explicit Open Frontier Disclosure",
         fontsize=13.2, fontweight="bold", color=NAVY, y=0.968,
     )
 
@@ -2032,15 +2032,15 @@ def generate_fig7(res: dict, lang: str) -> None:
     headers = (
         [
             "Szerkezeti tengely (1–10)",
-            "Tau Core Fekete Lyuk (σ_flow = −1, k = 0)",
-            "Tau Core Ősrobbanás & Kozmosz (σ_flow = +1, k = 0)",
+            "Tau Core Fekete Lyuk (σ_flow = −1, D1: k = 1)",
+            "Tau Core Ősrobbanás & Kozmosz (σ_flow = +1, D1: k = 1)",
             "Standard GR + ΛCDM (k ≥ 6 paraméter)",
         ]
         if hu else
         [
             "Structural Axis (1–10)",
-            "Tau Core Black Hole (σ_flow = −1, k = 0)",
-            "Tau Core Big Bang & Cosmos (σ_flow = +1, k = 0)",
+            "Tau Core Black Hole (σ_flow = −1, D1: k = 1)",
+            "Tau Core Big Bang & Cosmos (σ_flow = +1, D1: k = 1)",
             "Standard GR + ΛCDM (k ≥ 6 Parameters)",
         ]
     )
@@ -2126,9 +2126,9 @@ def generate_fig7(res: dict, lang: str) -> None:
 
     ax_bot.text(
         50.0, 95.5,
-        "5-Kapu Zéró Szabad Paraméteres (k = 0) Előretekintő Falszifikációs Eredménytábla"
+        "5-Kapu Auditált (D1: k = 1) Előretekintő Falszifikációs Eredménytábla"
         if hu else
-        "5-Gate Zero-Free-Parameter (k = 0) Prospective Falsification Scorecard",
+        "5-Gate Audited (D1: k = 1, a₀ Fitted) Prospective Falsification Scorecard",
         fontsize=10.6, fontweight="bold", color=NAVY, ha="center", va="center",
     )
 
@@ -2137,7 +2137,7 @@ def generate_fig7(res: dict, lang: str) -> None:
             ("1. KAPU: EHT & GW", "MEGFELELT",
              "Jelenlegi állapot:\n• Sgr A* (0.49σ), M87* (0.77σ)\n• GW150914 ΔN_plaq > 0\n• GW170817 |c_T/c−1| = 0\n──────────────\nCáfolva, ha (ngEHT/LISA/ET):\n• >1% nem-Kerr árnyékeltolódás\n• c_T ≠ c vagy visszhang-tűzfal"),
             ("2. KAPU: Korai CMB", "MEGFELELT",
-             "Jelenlegi állapot:\n• Ω_A/Ω_b = 5.3681 (k = 0)\n• Planck PR3 χ² = 584.24\n• 0.06σ paritás ΛCDM-mel\n──────────────\nCáfolva, ha (CMB-S4/LiteBIRD):\n• Ω_dm/Ω_b ∉ [5.25, 5.49]\n• K₄-inkompatibilis tenzor-index"),
+             "Jelenlegi állapot:\n• Ω_A/Ω_b = 5.3681 (D1: k = 1)\n• Planck PR3 χ² = 584.24\n• 0.06σ paritás ΛCDM-mel\n──────────────\nCáfolva, ha (CMB-S4/LiteBIRD):\n• Ω_dm/Ω_b ∉ [5.25, 5.49]\n• K₄-inkompatibilis tenzor-index"),
             ("3. KAPU: Koincidencia", "MEGFELELT",
              "Jelenlegi állapot:\n• z_acc ≡ z_dip = 0.63156\n• 15 CC χ²/dof = 0.38\n• 43 korong Δχ² = −88.78\n──────────────\nCáfolva, ha (Euclid DR2 / SKA):\n• ≥85 z > 4 külső korong (R≥4R_d)\n  statikus RAR-t követ (+11.3% helyett)"),
             ("4. KAPU: JWST Hajnal", "MEGFELELT",
@@ -2150,7 +2150,7 @@ def generate_fig7(res: dict, lang: str) -> None:
             ("GATE 1: EHT & GW", "PASS",
              "Current Benchmark:\n• Sgr A* (0.49σ), M87* (0.77σ)\n• GW150914 ΔN_plaq > 0\n• GW170817 |c_T/c−1| = 0\n──────────────\nFalsified If (ngEHT/LISA/ET):\n• >1% non-Kerr shadow shift\n• c_T ≠ c or firewall ringdown"),
             ("GATE 2: Planck CMB", "PASS",
-             "Current Benchmark:\n• Ω_A/Ω_b = 5.3681 (k = 0)\n• Planck PR3 χ² = 584.24\n• 0.06σ parity vs. ΛCDM\n──────────────\nFalsified If (CMB-S4/LiteBIRD):\n• Ω_dm/Ω_b ∉ [5.25, 5.49]\n• Tensor tilt incompatible w/ K₄"),
+             "Current Benchmark:\n• Ω_A/Ω_b = 5.3681 (D1: k = 1)\n• Planck PR3 χ² = 584.24\n• 0.06σ parity vs. ΛCDM\n──────────────\nFalsified If (CMB-S4/LiteBIRD):\n• Ω_dm/Ω_b ∉ [5.25, 5.49]\n• Tensor tilt incompatible w/ K₄"),
             ("GATE 3: Coincidence", "PASS",
              "Current Benchmark:\n• z_acc ≡ z_dip = 0.63156\n• 15 CC χ²/dof = 0.38\n• 43 Disks Δχ² = −88.78\n──────────────\nFalsified If (Euclid DR2 / SKA):\n• ≥85 z > 4 outer disks (R≥4R_d)\n  obey static RAR vs. +11.3% KH"),
             ("GATE 4: JWST Dawn", "PASS",
@@ -2192,12 +2192,12 @@ def generate_fig7(res: dict, lang: str) -> None:
         fc="#FEF9E7", ec=AMBER, lw=1.6,
     ))
     frontier_txt = (
-        "ŐSZINTE TUDOMÁNYOS HATÁRTERÜLETI NYILATKOZAT — NATURE_LEVEL_CLOSURE = hamis (k = 0 szabad paraméter):\n"
+        "ŐSZINTE TUDOMÁNYOS HATÁRTERÜLETI NYILATKOZAT — NATURE_LEVEL_CLOSURE = hamis (D1: k = 1, a₀ illesztett):\n"
         "• (1) POST-OCC-NU1 (EAS-SNPR-N1): Miért valósítja meg a Természet az operatív megfigyelő–forrás szektort (|ν| = 1, D_OS^op > 0) a rekordmentes üres (ν = 0) algebra helyett.\n"
         "• (2) Nem-perturbatív többcsúcsú ℓ* dinamika: A teljes többcsúcsú Wetterich-féle FRG parciális differenciálegyenlet egzakt integrálása a ℓ* = √(24π) ℓ_P visszapattanás és belső Cauchy-horizont mentén.\n"
         "• (3) Horizont-skálájú QFT visszahatás: Ahol c|κ̇_KH|/κ_KH² ~ O(1), valamint ≥ 31–85 kiterjedt (R ≥ 4R_d) z > 4 ALMA/JWST korong mérése a +11.3%-os KH–COCA szétválás 5σ igazolására."
         if hu else
-        "EXPLICIT HONEST FRONTIER DISCLOSURE — NATURE_LEVEL_CLOSURE = false (k = 0 Free Parameters):\n"
+        "EXPLICIT HONEST FRONTIER DISCLOSURE — NATURE_LEVEL_CLOSURE = false (D1: k = 1, a₀ Fitted):\n"
         "• (1) POST-OCC-NU1 (EAS-SNPR-N1): Unconditional ontological instantiation of a non-empty operational observer-source sector (|ν| = 1, D_OS^op > 0) rather than the recordless ν = 0 algebra.\n"
         "• (2) Non-Perturbative Multi-Vertex ℓ* Dynamics: Full multi-vertex Wetterich PDE integration beyond the 1-loop Ward-protected truncation across the ℓ* = √(24π) ℓ_P bounce and inner Cauchy horizon.\n"
         "• (3) Horizon-Scale QFT Backreaction & High-z Outer Disks: Direct QFT backreaction where c|κ̇_KH|/κ_KH² ~ O(1), plus ≥ 31–85 extended (R ≥ 4R_d) z > 4 ALMA/JWST disks to test the +11.3% KH–COCA split at 5σ."
