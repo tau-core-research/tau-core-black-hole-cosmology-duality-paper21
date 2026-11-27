@@ -4,7 +4,7 @@ generate_paper21_figures.py
 ===========================
 Deterministic 300-DPI Scientific Visualization Engine for Paper 21:
   `tau-core-black-hole-cosmology-duality-paper21`
-  ("Black Holes, the Big Bang, and Present Cosmic Expansion in Tau Core, v20, k = 0")
+  ("Black Holes, the Big Bang, and Present Cosmic Expansion in Tau Core, v20, D1: k = 1")
 
 Generates all 7 multi-panel publication-grade figures deterministically in:
   - 100% English (`figures/` and `paper21_submission_source/figures/`)
