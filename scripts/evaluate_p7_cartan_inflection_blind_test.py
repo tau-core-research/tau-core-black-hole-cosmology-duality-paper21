@@ -56,7 +56,6 @@ else:
 FIG_DIR = REPO_ROOT / "figures"
 EN_FIG_DIR = REPO_ROOT / "paper21_submission_source" / "figures"
 HU_FIG_DIR = REPO_ROOT / "paper21_hungarian_source" / "figures"
-ARTIFACT_DIR = Path("/Users/jolcsak/.gemini/antigravity/brain/a427c21d-9cd4-494e-9b77-f0a1253ad296")
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 EN_FIG_DIR.mkdir(parents=True, exist_ok=True)
 HU_FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -1073,11 +1072,6 @@ def render_p7_figure(suite_res: dict[str, Any], lang: str = "en") -> Path:
     fig.savefig(out_path, dpi=300)
     if not hu:
         fig.savefig(FIG_DIR / fname, dpi=300)
-    elif ARTIFACT_DIR.exists():
-        fig.savefig(ARTIFACT_DIR / "p7_cartan_inflection_coincidence_live_test_hu.png", dpi=240)
-        fig.savefig(ARTIFACT_DIR / "paper21_hu_fig8_p7_cartan_inflection_coincidence_and_blind_test.png", dpi=300)
-    if not hu and ARTIFACT_DIR.exists():
-        fig.savefig(ARTIFACT_DIR / "paper21_en_fig8_p7_cartan_inflection_coincidence_and_blind_test.png", dpi=300)
     plt.close(fig)
     return out_path
 

@@ -19,7 +19,7 @@ import subprocess
 import sys
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-TINYTEX_BIN = Path("/Users/jolcsak/Library/TinyTeX/bin/universal-darwin")
+TINYTEX_BIN = Path.home() / "Library" / "TinyTeX" / "bin" / "universal-darwin"
 
 
 def get_env_with_latex() -> dict[str, str]:
